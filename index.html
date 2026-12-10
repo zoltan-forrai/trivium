@@ -4,12 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/favicon.ico" />
+
     <script type="module" src="/index.js"></script>
 
     <link rel="stylesheet" href="/src/css/base.css" />
     <link rel="stylesheet" href="/src/css/typo.css" />
     <link rel="stylesheet" href="/src/css/header.css" />
     <link rel="stylesheet" href="/src/css/main.css" />
+    <link rel="stylesheet" href="/src/css/page/trivium.css" />
 
     <title>Trivium・gildrom.com</title>
   </head>
@@ -54,38 +56,75 @@
             <b>How to Read</b>
             <ul>
               <li>Introduction to Grammar</li>
-              <li>Grammar as Reading</li>
+              <li>
+                <details>
+                  <summary>Grammar as Reading</summary>
+                </details>
+              </li>
               <li>
                 <span>Grammar: Further Study</span>
                 <ul>
                   <li>
                     <details>
                       <summary>Languages</summary>
+                      <ul>
+                        <li>Why Study Languages</li>
+                      </ul>
                     </details>
                   </li>
                   <li>
                     <details>
                       <summary>Linguistics</summary>
+                      <ul>
+                        <li>Why Study Linguistics</li>
+                      </ul>
                     </details>
                   </li>
                   <li>
                     <details>
                       <summary>Semiotics</summary>
+                      <ul>
+                        <li>Why Study Semiotics</li>
+                      </ul>
                     </details>
                   </li>
                   <li>
                     <details>
                       <summary>Hermeneutics</summary>
+                      <ul>
+                        <li>Why Study Hermeneutics</li>
+                      </ul>
                     </details>
                   </li>
                   <li>
                     <details>
                       <summary>History</summary>
+                      <ul>
+                        <li>Why Study History</li>
+                        <li>Historiography</li>
+                        <li>
+                          <span>The Grammar of History</span>
+                          <ul>
+                            <li>The Time</li>
+                            <li>The Place</li>
+                            <li>The People</li>
+                            <li>The Events</li>
+                            <li>The Terms</li>
+                          </ul>
+                        </li>
+                        <li>Reading List</li>
+                      </ul>
                     </details>
                   </li>
                   <li>
                     <details>
                       <summary>Literature</summary>
+                      <ul>
+                        <li>Why Study Literature</li>
+                        <li>Literary History</li>
+                        <li>Literary Theory</li>
+                        <li>Reading List</li>
+                      </ul>
                     </details>
                   </li>
                 </ul>
@@ -99,7 +138,11 @@
             <b>How to Think</b>
             <ul>
               <li>Introduction to Logic</li>
-              <li>Logic as Thinking</li>
+              <li>
+                <details>
+                  <summary>Logic as Thinking</summary>
+                </details>
+              </li>
               <li>
                 <span>Logic: Further Study</span>
                 <ul>
@@ -123,7 +166,11 @@
             <b>How to Write</b>
             <ul>
               <li>Introduction to Rhetoric</li>
-              <li>Rhetoric as Writing</li>
+              <li>
+                <details>
+                  <summary>Rhetoric as Writing</summary>
+                </details>
+              </li>
               <li>
                 <span>Rhetoric: Further Study</span>
                 <ul>
@@ -149,50 +196,30 @@
         </ul>
         <!--  -->
         <ul>
-          <li>Glossary of Terms</li>
-          <li>Annotated Bibliography</li>
+          <li>
+            <b>Beyond the Trivium</b>
+            <ul>
+              <li>
+                <details>
+                  <summary>The Quadrivium (selection)</summary>
+                  <ul>
+                    <li>Mathematics</li>
+                    <li>Music</li>
+                  </ul>
+                </details>
+              </li>
+              <li>A Writer&rsquo;s Education</li>
+            </ul>
+          </li>
+        </ul>
+        <!--  -->
+        <ul>
+          <li><a href="./BM/clavis">Glossary of Terms</a></li>
+          <li><a href="./BM/bib">Annotated Bibliography</a></li>
         </ul>
         <!--  -->
       </article>
       <svg class="my-sigil"></svg>
-      <style>
-        * {
-          text-align: justify;
-        }
-
-        li::marker {
-          content: "" !important;
-        }
-
-        ul:is(ul ul) {
-          margin: 0;
-        }
-
-        ul:has(> li > details) {
-          padding-left: calc(24px - 19.2px);
-        }
-
-        details,
-        summary {
-          line-height: 1.5;
-        }
-
-        summary {
-          &:hover {
-            filter: brightness(1.2);
-          }
-
-          &::marker {
-            content: "+ ";
-            font-family: "JetBrains Mono";
-            font-size: 1rem;
-          }
-
-          &:is(:open &)::marker {
-            content: "– ";
-          }
-        }
-      </style>
     </main>
   </body>
 </html>
